@@ -1,0 +1,8 @@
+# .dockerignore
+node_modules
+.git
+.gitignore
+README.md
+build
+.dockerignore
+Dockerfile
